@@ -21,7 +21,7 @@ This project demonstrates business intelligence design and financial reporting l
 - **Quarterly guarantee:** Three monthly guarantee amounts of $2,450, or $7,350 per quarter.
 - **True-up:** When earned commission is below the quarterly guarantee, a true-up brings the quarterly commission payout up to the guarantee. When earned commission exceeds the guarantee, the earned amount is paid instead.
 - **Quarterly commission cap:** $15,000 per quarter.
-- **Annual payout cap:** $50,000, tracked cumulatively in the example.
+- **Annual commission payout cap:** $50,000, tracked cumulatively against commission payouts after guarantee true-ups; bonuses are excluded from the cap calculation.
 - **Other bonuses:** $500 per quarter, with the $250 bank bonus shown as a component of that total (not an additional amount).
 
 ## Annual Reconciliation
@@ -39,7 +39,7 @@ This project demonstrates business intelligence design and financial reporting l
 | Other bonuses, including bank bonus | $2,000 |
 | **Total payout** | **$35,598** |
 
-The annual payout is below the illustrative $50,000 annual cap. Quarterly and fiscal-year values are shown in the dashboard for reconciliation.
+The fiscal-year commission payout of $33,598 is below the illustrative $50,000 annual commission cap, leaving $16,402 of commission-cap capacity. The $2,000 in other bonuses is added after the commission cap calculation, bringing total payout to $35,598. Quarterly and fiscal-year values are shown in the dashboard for reconciliation.
 
 ## Technical Skills Demonstrated
 
